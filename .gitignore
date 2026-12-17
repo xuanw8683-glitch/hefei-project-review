@@ -1,0 +1,23 @@
+# Local files and private project materials
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.idea/
+.vscode/
+__pycache__/
+private/
+projects/
+reviews/
+notes/
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.csv
+*.zip
+*.log
+*.tmp
