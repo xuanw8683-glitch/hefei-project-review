@@ -1,0 +1,4 @@
+interface:
+  display_name: "合肥项目研判"
+  short_description: "独立研判项目价值与合肥落地条件，生成内部报告、项目一页纸和投资分析报告"
+  default_prompt: "使用 $hefei-project-review 完整研判本项目落地合肥的可行性，交付内部综合研判 HTML、项目一页纸 PDF 和投资价值分析 HTML。"
