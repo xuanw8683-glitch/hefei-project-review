@@ -1,4 +1,4 @@
 interface:
-  display_name: "合肥项目研判"
-  short_description: "独立研判项目价值与合肥落地条件，生成内部报告、项目一页纸和投资分析报告"
-  default_prompt: "使用 $hefei-project-review 完整研判本项目落地合肥的可行性，交付内部综合研判 HTML、项目一页纸 PDF 和投资价值分析 HTML。"
+  display_name: "产业项目落地研判与城市选址"
+  short_description: "默认研判合肥，支持指定城市或园区、多地对比及全国和区域反向选址"
+  default_prompt: "请用 $hefei-project-review 完整研判本项目，按我指定的范围进行落地分析或选址，生成综合研判报告、项目一页纸和投资价值分析报告。"
